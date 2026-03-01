@@ -1,0 +1,18 @@
+{% extends 'assets/assets/base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-7">
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb small">
+                <li class="breadcrumb-item"><a href="{% url 'asset_list' %}" class="text-decoration-none text-muted">Inventory</a></li>
+                <li class="breadcrumb-item active fw-bold text-indigo" aria-current="page">Log Maintenance</li>
+            </ol>
+        </nav>
+
+        <div class="content-card">
+            <div class="d-flex align-items-center gap-3 mb-4">
+                <div class="rounded-circle d-flex align-items-center justify-content-center" 
+                     style="width:48px; height:48px; background:#eef2ff; color:#6366f1;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-tools" viewBox="0 0 16 16">
+                        <path d="M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.
